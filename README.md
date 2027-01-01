@@ -1,6 +1,6 @@
 # Personal Training AI Connector (PTAC) public website
 
-Informational product site for PTAC, operated by Eric Fu, an independent developer.
+Informational product site for PTAC, operated by an independent developer.
 
 - [Product homepage](https://ericwahoo.github.io/ptac-site/)
 - [Privacy Policy](https://ericwahoo.github.io/ptac-site/privacy.html)
